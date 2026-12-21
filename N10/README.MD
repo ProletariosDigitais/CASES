@@ -24,7 +24,7 @@
 ## Instruções e Peças Suportadas
 
 - **Placa-mãe compatível:** **ITX** ou **mATX**.
-[Tipos de Fontes](https://raw.githubusercontent.com/ProletariosDigitais/CASES/main/N10/imagens/fontes.jpg)
+![Tipos de Fontes](https://github.com/ProletariosDigitais/CASES/blob/main/N10/imagens/fontes.jpg)
 - **Fontes de alimentação (300W SFX Seasonic e FlexATX 200W):** Suficientes para uso como NAS básico sem placa de vídeo dedicada para transcodificação. Nenhuma das duas fontes possui conectores de energia para placa de vídeo.
 - **CPU Cooler (altura máxima):**
   - **Até 47 mm** com fonte **SFX**.
@@ -33,8 +33,8 @@
   - **Traseira:** 2x **120 × 120 × 25 mm**.
   - **Frente:** até 2x **120 × 120 mm**, **92 × 92 mm** ou **80 × 80 mm** (é permitido misturar tamanhos diferentes).
 - **Uso de cabos alternativos e adaptadores:** 
-[Cabo SATA Generico](https://raw.githubusercontent.com/ProletariosDigitais/CASES/main/N10/imagens/sata-generico.jpeg)
-[Cabo SATA Indicado](https://raw.githubusercontent.com/ProletariosDigitais/CASES/main/N10/imagens/sata-indicado.jpeg)
+![Cabo SATA Generico](https://github.com/ProletariosDigitais/CASES/blob/main/N10/imagens/sata-generico.jpeg)
+![Cabo SATA Indicado](https://github.com/ProletariosDigitais/CASES/blob/main/N10/imagens/sata-indicado.jpeg)
 A imagem de referência é de outro produto nosso que utiliza o mesmo princípio de fixação dos cabos. Se optar por não comprar os cabos sugeridos (**SATA Dados** e **SATA Power**), você pode usar qualquer cabo — basta remover o adaptador da parte de trás dos discos.
 - **Cuidados na instalação e desmontagem:** O gabinete foi pensado para instalar e desmontar tudo com facilidade. Se alguma peça parecer presa ou difícil de encaixar/separar, **pare e mande uma foto** — não force nada para não danificar. Respondemos com o procedimento correto, pois entendemos que nem todo cliente tem a mesma experiência com montagem de gabinete e PC.
 
