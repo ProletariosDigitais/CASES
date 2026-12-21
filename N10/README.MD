@@ -25,6 +25,7 @@
 
 - **Placa-mãe compatível:** **ITX** ou **mATX**.
 ![Tipos de Fontes](https://github.com/ProletariosDigitais/CASES/blob/main/N10/imagens/fontes.jpg)
+- O N10 Suporta apenas Fonte SFX e FlexITX, fonte ATX somente no N10 Plus.
 - **Fontes de alimentação (300W SFX Seasonic e FlexATX 200W):** Suficientes para uso como NAS básico sem placa de vídeo dedicada para transcodificação. Nenhuma das duas fontes possui conectores de energia para placa de vídeo.
 - **CPU Cooler (altura máxima):**
   - **Até 47 mm** com fonte **SFX**.
