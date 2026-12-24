@@ -37,6 +37,7 @@
 ![Cabo SATA Generico](https://github.com/ProletariosDigitais/CASES/blob/main/N10/imagens/sata-generico.jpeg)
 ![Cabo SATA Indicado](https://github.com/ProletariosDigitais/CASES/blob/main/N10/imagens/sata-indicado.jpeg)
 A imagem de referência é de outro produto nosso que utiliza o mesmo princípio de fixação dos cabos. Se optar por não comprar os cabos sugeridos (**SATA Dados** e **SATA Power**), você pode usar qualquer cabo — basta remover o adaptador da parte de trás dos discos.
+**Qual a vantagem de usar os cabos sugeridos?** Como os cabos servem nos adaptadores, e os cabos ficam fixos nos adaptadores, você vai conseguir inserir e remover os discos pela frente, sem ter que se preocupar em remover ou conectar os cabos manualmente.
 - **Cuidados na instalação e desmontagem:** O gabinete foi pensado para instalar e desmontar tudo com facilidade. Se alguma peça parecer presa ou difícil de encaixar/separar, **pare e mande uma foto** — não force nada para não danificar. Respondemos com o procedimento correto, pois entendemos que nem todo cliente tem a mesma experiência com montagem de gabinete e PC.
 
 ## Recebimento e Garantia
